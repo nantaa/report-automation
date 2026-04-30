@@ -1,0 +1,26 @@
+# Global ignores
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Laravel
+backend/vendor/
+backend/storage/
+backend/bootstrap/cache/*.php
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
